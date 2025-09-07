@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**dvidonis/dvidonis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 ¡Hola! Soy Dani
 
-Here are some ideas to get you started:
+🎓 Estudiante de **Análisis de Sistemas**  
+💻 Apasionada por la **programación**, **bases de datos** y el mundo del desarrollo de software.  
+🌱 Actualmente aprendiendo **Python**, **MySQL**, **modelado y diseño de software**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Objetivos
+- Seguir creciendo en el ámbito de la tecnología.  
+- Colaborar en proyectos que me permitan aplicar mis conocimientos.  
+- Desarrollarme como futura profesional en IT.  
+
+---
+
+## 🛠️ Tecnologías que estoy aprendiendo
+- Python 🐍  
+- SQL (MySQL) 🗄️  
+- Git & GitHub 🌐  
+
+
+---
+✨ *Gracias por visitar mi perfil* ✨
